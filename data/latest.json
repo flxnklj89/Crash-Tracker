@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-27T15:02:37.241874+00:00",
+  "fetchedAt": "2026-12-27T20:20:26.910943+00:00",
   "meta": {
     "schemaVersion": "3.0",
     "source": "FRED + Google News RSS",
@@ -20572,5 +20572,108 @@
       }
     ]
   },
-  "news": []
+  "news": [
+    {
+      "title": "China’s Stock Market Group Calls for Coordinated Support: Report",
+      "source": "Bloomberg.com",
+      "publishedAt": "2026-12-27T04:15:00+00:00",
+      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOS25BSU5HVXQtTlBPeE9YZkJHMExTUXF5MmlOZTFuaWZ1RkVoaktuZmRRbE94dlJrRTFRRjB6T1pYTWlZamJGeGljY0RoNnl3T1dueTg5eHJkQWlIeGk0d3JhelhQQjBHdkJQRXJJRHpTdUNiUXhpcThhLVpfNDFfVXF5ODFZTldfdDY4S0M2eGNfVVVoOXJPd1lLaUNkb3RuMVpELU1LVFFoQWtFYjAtVmxYM1E?oc=5",
+      "bucket": "Globales Wachstum",
+      "summary": "Die Meldung betrifft wichtige Wirtschaftsblöcke außerhalb der USA. Das ist relevant für Nachfrage, Währungen, Industrie und Rohstoffe.",
+      "impact": "Mittel, bei großen Wachstums- oder Währungssignalen auch hoch.",
+      "probability": "Mittel, weil globale Themen oft über mehrere Tage in Marktpreise einsickern.",
+      "horizon": "Tage bis Wochen.",
+      "priceEffect": "Weltaktien, Rohstoffe, Exportwerte und regionale Währungen könnten besonders reagieren.",
+      "assets": [
+        "Weltaktien",
+        "Währungen",
+        "Rohstoffe"
+      ]
+    },
+    {
+      "title": "Warren Buffett Wrote, \"If You Wait for the Robins, Spring Will Be Over.\" History Says When the Stock Market Usually Bottoms in a Recession.",
+      "source": "The Motley Fool",
+      "publishedAt": "2026-12-27T05:43:01+00:00",
+      "link": "https://news.google.com/rss/articles/CBMihwJBVV95cUxOdl8zRjJ2Z0phM3lldGI5ZlpWSTR1OFh2WGV5VkJLX2xwRG10V3BWNDdoSGRwQ2w0ci1nWXdHX1pZbmFsbzJWUUUwMEgzSXRrdTlHS2g0MEppWEVXMTdIdkRMQzBGYjZPZkZOU0tjQ3VDRDlLLXZJS21UWnhTN3VsNFdVRVozZWM0YmUwMkNVNWVHSUkyUzYyZXB4NHRxd3lvOXFtQUkzTktpenh2UUVwU3RCd3BTN0lTUUc0M3MybndIbm96eXBSZE1MXzNaTHhoc1lwdnZkZjRaTzR5cFRWajgzalplZ3NCQWJQU0d4SHVWWk83N2FsUU9zbW1TZmZ3UXpDc1lfaw?oc=5",
+      "bucket": "Marktkontext",
+      "summary": "Die Meldung liefert zusätzlichen Kontext dafür, wie Risikoappetit, Wachstumserwartungen oder Inflation kurzfristig verschoben werden können.",
+      "impact": "Eher mittel. Der Effekt hängt davon ab, ob weitere Daten die Meldung bestätigen.",
+      "probability": "Mittel. Einzelmeldungen bewegen Märkte oft erst dann stärker, wenn Folgeinfos nachkommen.",
+      "horizon": "Kurzfristig bis einige Tage.",
+      "priceEffect": "Am ehesten betroffen sind breite Aktienindizes, Anleihen oder Währungen – je nachdem, worauf die Meldung einzahlt.",
+      "assets": [
+        "Aktien",
+        "Anleihen",
+        "Währungen"
+      ]
+    },
+    {
+      "title": "China securities group urges coordinated support to stabilize stock market: report",
+      "source": "Investing.com",
+      "publishedAt": "2026-12-27T07:04:56+00:00",
+      "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNRHdzUjZGSUtiSVVBX2JBekx5b2JaS2YyM0tnLS1zcnItMVNYa0NLbHFudlhCRXVQdjZNbXA5eFhQZUJoS0ptY0dvdG1Tcm1rMzIwVGxqYnk2dEJxUUN0dVY1REVoUlFwUjZJMFdzUFZFZ0l1dmMxd21JS25kYW5XOC1VY0Myc1NQeUVybC1tNW9ZSi1jVW1ieVRMbFBoN1pXNktlTDkyOGhhY0FKZU8xRkVHbW1IYUw4TWQzVDE5bVpUbVBPUURtbWNRMmZQa0ZiQXo4Qg?oc=5",
+      "bucket": "Globales Wachstum",
+      "summary": "Die Meldung betrifft wichtige Wirtschaftsblöcke außerhalb der USA. Das ist relevant für Nachfrage, Währungen, Industrie und Rohstoffe.",
+      "impact": "Mittel, bei großen Wachstums- oder Währungssignalen auch hoch.",
+      "probability": "Mittel, weil globale Themen oft über mehrere Tage in Marktpreise einsickern.",
+      "horizon": "Tage bis Wochen.",
+      "priceEffect": "Weltaktien, Rohstoffe, Exportwerte und regionale Währungen könnten besonders reagieren.",
+      "assets": [
+        "Weltaktien",
+        "Währungen",
+        "Rohstoffe"
+      ]
+    },
+    {
+      "title": "Charles Schwab Warns Stock Market Investors to Expect Less in 2027",
+      "source": "BeInCrypto",
+      "publishedAt": "2026-12-27T13:46:52+00:00",
+      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9scV91MUF4XzFLZ0NMVFVmdGZJQzNjWVRQNHQ4cVhKQkhFbmo3eEh4Yko5bHgycUJoRWZlQUxCNkc5RVlXUGJQMWUybUh0bEJiaHRqVHB1V1dZeFRQa2dnbGhmVFVjMXg0?oc=5",
+      "bucket": "Marktkontext",
+      "summary": "Die Meldung liefert zusätzlichen Kontext dafür, wie Risikoappetit, Wachstumserwartungen oder Inflation kurzfristig verschoben werden können.",
+      "impact": "Eher mittel. Der Effekt hängt davon ab, ob weitere Daten die Meldung bestätigen.",
+      "probability": "Mittel. Einzelmeldungen bewegen Märkte oft erst dann stärker, wenn Folgeinfos nachkommen.",
+      "horizon": "Kurzfristig bis einige Tage.",
+      "priceEffect": "Am ehesten betroffen sind breite Aktienindizes, Anleihen oder Währungen – je nachdem, worauf die Meldung einzahlt.",
+      "assets": [
+        "Aktien",
+        "Anleihen",
+        "Währungen"
+      ]
+    },
+    {
+      "title": "Which stock market sector could be set to surge in 2027?",
+      "source": "Yahoo Finance UK",
+      "publishedAt": "2026-12-27T16:46:00+00:00",
+      "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNN2xjWWNQOEhhU1N4VEsxQnptZDY2WFVIeXRVdWNBa2VETlE0d0l4Z0dFMlRpd0ZZaDI0VE5rcEI3aFI4cDhLNlBfX2dJNGMzallIeEJhcUpyLXpPU3BGZVRPMzhiM3RGNjdlbndNOFhBdmFlNUdDTDFkTmcyYkpqdjY3THU?oc=5",
+      "bucket": "Marktkontext",
+      "summary": "Die Meldung liefert zusätzlichen Kontext dafür, wie Risikoappetit, Wachstumserwartungen oder Inflation kurzfristig verschoben werden können.",
+      "impact": "Eher mittel. Der Effekt hängt davon ab, ob weitere Daten die Meldung bestätigen.",
+      "probability": "Mittel. Einzelmeldungen bewegen Märkte oft erst dann stärker, wenn Folgeinfos nachkommen.",
+      "horizon": "Kurzfristig bis einige Tage.",
+      "priceEffect": "Am ehesten betroffen sind breite Aktienindizes, Anleihen oder Währungen – je nachdem, worauf die Meldung einzahlt.",
+      "assets": [
+        "Aktien",
+        "Anleihen",
+        "Währungen"
+      ]
+    },
+    {
+      "title": "S&P 500 and Dow Jones Outlook: Top Stock Market News This Week",
+      "source": "Benzinga",
+      "publishedAt": "2026-12-27T19:30:07+00:00",
+      "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxObXhMVmppQTMyYWI3WUJuSWNJLVVFR1ZUSS1pM3ZlZktpMms3UkRyUHAzTlpYOUdjNnNjV0dBT29XbVYwTzdrdklwckdtaVBLZVh4eEROUXoyd2N0SjROdEx4Ukd3dVNjQTFnQjJETkhSQVAwTUl2NThGbUVuaEVDZGFDdC1JR0pwR0NGRXk2SF9ZWGFjaG9uUzNJRDdreUZycTVKOXlYZ3FQZ2JYUkRyaEQyNXNRZmk5UXo0?oc=5",
+      "bucket": "Marktkontext",
+      "summary": "Die Meldung liefert zusätzlichen Kontext dafür, wie Risikoappetit, Wachstumserwartungen oder Inflation kurzfristig verschoben werden können.",
+      "impact": "Eher mittel. Der Effekt hängt davon ab, ob weitere Daten die Meldung bestätigen.",
+      "probability": "Mittel. Einzelmeldungen bewegen Märkte oft erst dann stärker, wenn Folgeinfos nachkommen.",
+      "horizon": "Kurzfristig bis einige Tage.",
+      "priceEffect": "Am ehesten betroffen sind breite Aktienindizes, Anleihen oder Währungen – je nachdem, worauf die Meldung einzahlt.",
+      "assets": [
+        "Aktien",
+        "Anleihen",
+        "Währungen"
+      ]
+    }
+  ]
 }
